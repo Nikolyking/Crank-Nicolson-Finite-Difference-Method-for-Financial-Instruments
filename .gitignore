@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Python packaging
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Logs
+*.log
+
+# Plots/outputs (optional)
+# figures/
